@@ -1,0 +1,96 @@
+.hero {
+    background-color: var(--banner-color);
+}
+
+.hero__container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 96px;
+    height: 663px;
+}
+
+/* min-width: 375px max-width: 1440px */
+.hero__text-panel {
+    width: clamp(22.375rem, 16.015rem + 27.14vw, 40.438rem);
+    padding-top: clamp(2.5rem, 1.048rem + 6.2vw, 6.625rem);
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+}
+
+@media (width <= 992px) {
+    .hero__container {
+       align-items: center;
+       flex-wrap: wrap;
+       height: auto;
+    }
+}
+
+.hero__title {
+    margin-bottom: clamp(1.25rem, 0.942rem + 1.31vw, 2.125rem);
+    font-family: var(--second-family);
+    font-weight: 900;
+    font-size: clamp(2rem, 1.45rem + 2.35vw, 3.563rem);
+    line-height: clamp(106%, calc(106% + 6 * (100vw - 375px) / 1065), 112%);
+}
+
+.hero__text {
+    font-size: clamp(0.875rem, 0.831rem + 0.19vw, 1rem);
+    line-height: clamp(138%, calc(138% + 19 * (100vw - 375px) / 1065), 157%);
+    margin-bottom: clamp(1.438rem, 1.239rem + 0.85vw, 2rem);
+    width: clamp(22.375rem, 18.128rem + 18.12vw, 34.438rem);
+}
+
+.hero__button {
+    margin-bottom: clamp(1.25rem, 0.634rem + 2.63vw, 3rem);
+    border-radius: 62px;
+    padding: 16px 54px;
+    width: clamp(210px, calc(358px - 148 * (100vw - 375px) / 1065), 358px);
+    height: 52px;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 15px 0;  
+    color: var(--bg-color);
+    background-color: var(--main-color);
+}
+
+.hero__number-panel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: clamp(19.625rem, 12.363rem + 30.99vw, 40.25rem);
+    gap: clamp(0.75rem, 0.706rem + 0.19vw, 0.875rem) clamp(3.5rem, 3.324rem + 0.75vw, 4rem);
+    align-self: center;
+}
+
+.hero__card-number {
+    font-weight: 700;
+    font-size: clamp(1.5rem, 1.148rem + 1.5vw, 2.5rem);
+}
+
+.hero__card-text {
+    font-size: clamp(0.75rem, 0.662rem + 0.38vw, 1rem);
+    line-height: clamp(138%, calc(138% + 45 * (100vw - 375px) / 1065), 183%);
+}
+
+.hero__img {
+    position: absolute;
+    right: clamp(0.5rem, -8.357rem + 14.29vw, 4.5rem);
+    width: auto;
+    height: auto;
+    object-fit: cover; 
+    z-index: 0;       
+}
+
+@media (width <= 992px) {
+    .hero__img {
+       position: static;
+       z-index: 1;
+    }
+}
+
+@media (width > 1440px) {
+    .hero__img {
+        right: max(72px, calc(50vw - 648px));
+    }
+}
