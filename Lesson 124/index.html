@@ -126,20 +126,22 @@
                 <p class="hero__card-text text-regular">Всемирных брендов</p>
               </article>
               <article class="hero__card">
-                <p class="hero__card-number">2000+</p>
+                <p class="hero__card-number">2 000+</p>
                 <p class="hero__card-text text-regular">Качественных товаров</p>
               </article>
               <article class="hero__card">
-                <p class="hero__card-number">30000+</p>
+                <p class="hero__card-number">30 000+</p>
                 <p class="hero__card-text text-regular">Счастливых клиентов</p>
               </article>
             </div>
           </div>
-          <img
-            class="hero__img"
-            src="./images/hero-bg-image.png"
-            alt="Стильная пара"
-          />
+          <picture class="hero__picture">
+            <source
+              media="(min-width: 768px) and (max-width: 1024px)"
+              srcset="./images/hero-image-768-1024.png"
+            />
+            <img src="./images/hero-image.png" alt="Стильная пара" />
+          </picture>
         </div>
       </section>
     </main>

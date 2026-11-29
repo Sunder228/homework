@@ -18,7 +18,7 @@
     z-index: 1;
 }
 
-@media (width <= 992px) {
+@media (width <= 768px) {
     .hero__container {
        align-items: center;
        flex-wrap: wrap;
@@ -73,7 +73,7 @@
     line-height: clamp(138%, calc(138% + 45 * (100vw - 375px) / 1065), 183%);
 }
 
-.hero__img {
+.hero__picture {
     position: absolute;
     right: clamp(0.5rem, -8.357rem + 14.29vw, 4.5rem);
     width: auto;
@@ -82,15 +82,15 @@
     z-index: 0;       
 }
 
-@media (width <= 992px) {
-    .hero__img {
+@media (width <= 768px) {
+    .hero__picture {
        position: static;
        z-index: 1;
     }
 }
 
 @media (width > 1440px) {
-    .hero__img {
+    .hero__picture {
         right: max(72px, calc(50vw - 648px));
     }
 }
