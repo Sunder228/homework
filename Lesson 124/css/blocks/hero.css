@@ -3,16 +3,22 @@
 }
 
 .hero__container {
+    position: relative;
     display: flex;
     flex-direction: column;
     margin-top: 96px;
     height: 663px;
 }
 
-/* min-width: 375px max-width: 1440px */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero__container {
+    height: clamp(31.25rem, 13.097rem + 37.82vw, 41.438rem); 
+  }
+}
+
 .hero__text-panel {
-    width: clamp(22.375rem, 16.015rem + 27.14vw, 40.438rem);
-    padding-top: clamp(2.5rem, 1.048rem + 6.2vw, 6.625rem);
+    max-width: clamp(22.375rem, 16.015rem + 27.14vw, 40.438rem);
+    padding-top: clamp(2.5rem, -2.214rem + 9.82vw, 6.625rem);
     display: flex;
     flex-direction: column;
     z-index: 1;
@@ -27,29 +33,37 @@
 }
 
 .hero__title {
-    margin-bottom: clamp(1.25rem, 0.942rem + 1.31vw, 2.125rem);
+    margin-bottom: clamp(1.25rem, 0.25rem + 2.08vw, 2.125rem);
     font-family: var(--second-family);
     font-weight: 900;
     font-size: clamp(2rem, 1.45rem + 2.35vw, 3.563rem);
-    line-height: clamp(106%, calc(106% + 6 * (100vw - 375px) / 1065), 112%);
+    line-height: 112%;
 }
 
 .hero__text {
     font-size: clamp(0.875rem, 0.831rem + 0.19vw, 1rem);
-    line-height: clamp(138%, calc(138% + 19 * (100vw - 375px) / 1065), 157%);
-    margin-bottom: clamp(1.438rem, 1.239rem + 0.85vw, 2rem);
-    width: clamp(22.375rem, 18.128rem + 18.12vw, 34.438rem);
+    line-height: 137%;
+    margin-bottom: clamp(1.438rem, 0.795rem + 1.34vw, 2rem);
+    max-width: clamp(22.375rem, 18.128rem + 18.12vw, 34.438rem);
+}
+
+@media (width <= 768px) {
+    .hero__title {
+      line-height: 106%;
+    }
+
+    .hero__text {
+      line-height: 157%;
+    }
 }
 
 .hero__button {
-    margin-bottom: clamp(1.25rem, 0.634rem + 2.63vw, 3rem);
+    margin-bottom: clamp(1.25rem, -0.75rem + 4.17vw, 3rem);
     border-radius: 62px;
-    padding: 16px 54px;
-    width: clamp(210px, calc(358px - 148 * (100vw - 375px) / 1065), 358px);
-    height: 52px;
+    padding: 15px clamp(47px, 147.06px - 6.95vw, 121px);
+    width: fit-content;
     font-weight: 500;
     font-size: 16px;
-    padding: 15px 0;  
     color: var(--bg-color);
     background-color: var(--main-color);
 }
@@ -58,9 +72,14 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    width: clamp(19.625rem, 12.363rem + 30.99vw, 40.25rem);
-    gap: clamp(0.75rem, 0.706rem + 0.19vw, 0.875rem) clamp(3.5rem, 3.324rem + 0.75vw, 4rem);
-    align-self: center;
+    gap: 12px 64px;
+}
+
+@media (width <= 768px) {
+    .hero__number-panel {
+      gap: 12px 56px;
+    }
+
 }
 
 .hero__card-number {
@@ -70,16 +89,35 @@
 
 .hero__card-text {
     font-size: clamp(0.75rem, 0.662rem + 0.38vw, 1rem);
-    line-height: clamp(138%, calc(138% + 45 * (100vw - 375px) / 1065), 183%);
+    line-height: 138%
+}
+
+@media (width <= 768px) {
+    .hero__card-text {
+      line-height: 183%;
+    }
 }
 
 .hero__picture {
     position: absolute;
-    right: clamp(0.5rem, -8.357rem + 14.29vw, 4.5rem);
-    width: auto;
-    height: auto;
+    bottom: 0;
+    right: 0;
     object-fit: cover; 
-    z-index: 0;       
+    z-index: 0;    
+}
+
+.hero__img {
+  display: block; /* убирает лишний отступ снизу в 3-4px */
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero__picture {
+    width: clamp(25rem, -0.392rem + 52.9vw, 39.25rem);
+    height: auto; 
+  }
 }
 
 @media (width <= 768px) {
@@ -91,6 +129,6 @@
 
 @media (width > 1440px) {
     .hero__picture {
-        right: max(72px, calc(50vw - 648px));
+        right: max(0, calc(50vw - 720px));
     }
 }
