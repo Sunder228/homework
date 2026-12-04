@@ -9,3 +9,5 @@
 @import "./blocks/menu.css";
 @import "./blocks/burger.css";
 @import "./blocks/hero.css";
+@import "./blocks/marquee.css";
+@import "./blocks/marquee-mobile.css";
