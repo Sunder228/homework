@@ -1,0 +1,48 @@
+.marquee {
+  overflow: hidden;
+  width: 100%;
+  padding: 42px 0;
+  background-color: var(--main-color);
+}
+
+@media (width <= 768px) {
+    .marquee {
+        display: none;
+    }
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 15s linear infinite;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+.marquee__group {
+  display: flex;
+  align-items: center;
+  gap: 106px;
+  padding-right: 106px; 
+}
+
+.marquee__icon {
+  flex-shrink: 0;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee__track {
+    animation: none;
+  }
+}
