@@ -1,0 +1,540 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <script defer src="./js/index.js" type="module"></script>
+    <title>Shop.co</title>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <button
+          class="header__burger burger"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="header__menu"
+        >
+          <svg width="24" height="24">
+            <use
+              class="burger__icon-menu"
+              href="./icons/sprite.svg#burger"
+            ></use>
+            <!-- <use
+              class="burger__icon-cross"
+              href="./icons/sprite.svg#cross"
+            ></use> -->
+          </svg>
+        </button>
+        <a class="logo header__logo" href="#">shop.co</a>
+        <nav
+          class="menu header__menu"
+          id="header__menu"
+          aria-label="Главное меню"
+        >
+          <ul class="menu__list">
+            <li class="menu__item">
+              <button class="menu__button menu__link">
+                Магазин
+                <div class="menu__button-mark">
+                  <svg class="menu__button-mark-icon" width="16" height="16">
+                    <use href="./icons/sprite.svg#mark"></use>
+                  </svg>
+                </div>
+              </button>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#discounts">Скидки</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#new">Новые поступления</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#brands">Бренды</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="header__controls">
+          <form class="header__search-form" action="/search">
+            <button
+              class="header__search-button"
+              title="Поиск"
+              aria-label="Поиск"
+            >
+              <svg
+                class="header__search-icon"
+                width="24"
+                height="24"
+                fill-opacity="0.4"
+              >
+                <use href="./icons/sprite.svg#search"></use>
+              </svg>
+            </button>
+            <input
+              class="header__search-input"
+              type="search"
+              name="search"
+              placeholder="Искать товары..."
+            />
+          </form>
+          <div class="header__actions">
+            <button
+              class="header__actions-button header__actions-search"
+              title="Поиск"
+              aria-label="Поиск"
+            >
+              <svg class="header__search-icon" width="24" height="24">
+                <use href="./icons/sprite.svg#search"></use>
+              </svg>
+            </button>
+            <button
+              class="header__actions-button"
+              title="Корзина"
+              aria-label="Корзина"
+            >
+              <svg class="header-actions__icon" width="24" height="24">
+                <use href="./icons/sprite.svg#cart"></use>
+              </svg>
+            </button>
+            <button
+              class="header__actions-button"
+              title="Профиль"
+              aria-label="Профиль"
+            >
+              <svg class="header-actions__icon" width="24" height="24">
+                <use href="./icons/sprite.svg#profile"></use>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__text-panel">
+            <h1 class="hero__title">НАЙДИ ОДЕЖДУ КОТОРАЯ ВЫРАЗИТ ТВОЙ СТИЛЬ</h1>
+            <p class="hero__text text-regular">
+              Просмотрите наш набор тщательно сделанной одежды, созданный чтобы
+              подчеркнуть ваш индивидуальный стиль.
+            </p>
+            <button class="hero__button">Купить сейчас</button>
+            <div class="hero__number-panel">
+              <article class="hero__card">
+                <p class="hero__card-number">200+</p>
+                <p class="hero__card-text text-regular">Всемирных брендов</p>
+              </article>
+              <article class="hero__card">
+                <p class="hero__card-number">2 000+</p>
+                <p class="hero__card-text text-regular">Качественных товаров</p>
+              </article>
+              <article class="hero__card">
+                <p class="hero__card-number">30 000+</p>
+                <p class="hero__card-text text-regular">Счастливых клиентов</p>
+              </article>
+            </div>
+          </div>
+          <picture class="hero__picture">
+            <source
+              media="(min-width: 768px) and (max-width: 900px)"
+              srcset="./images/hero-image-768-900.png"
+            />
+            <img
+              class="hero__img"
+              src="./images/hero-image.png"
+              alt="Стильная пара"
+            />
+          </picture>
+        </div>
+      </section>
+      <section class="marquee">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <svg
+              class="marquee__icon"
+              aria-hidden="true"
+              width="167"
+              height="34"
+            >
+              <use href="./icons/marquee-sprite.svg#versace"></use>
+            </svg>
+            <svg
+              class="marquee__icon"
+              aria-hidden="true"
+              width="91"
+              height="38"
+            >
+              <use href="./icons/marquee-sprite.svg#zara"></use>
+            </svg>
+            <svg
+              class="marquee__icon"
+              aria-hidden="true"
+              width="156"
+              height="36"
+            >
+              <use href="./icons/marquee-sprite.svg#gucci"></use>
+            </svg>
+            <svg
+              class="marquee__icon"
+              aria-hidden="true"
+              width="194"
+              height="32"
+            >
+              <use href="./icons/marquee-sprite.svg#prada"></use>
+            </svg>
+            <svg
+              class="marquee__icon"
+              aria-hidden="true"
+              width="207"
+              height="34"
+            >
+              <use href="./icons/marquee-sprite.svg#calvin-klein"></use>
+            </svg>
+          </div>
+
+          <!-- Копия группы для бесшовной прокрутки -->
+          <div class="marquee__group" aria-hidden="true">
+            <svg class="marquee__icon" width="167" height="34">
+              <use href="./icons/marquee-sprite.svg#versace"></use>
+            </svg>
+            <svg class="marquee__icon" width="91" height="38">
+              <use href="./icons/marquee-sprite.svg#zara"></use>
+            </svg>
+            <svg class="marquee__icon" width="156" height="36">
+              <use href="./icons/marquee-sprite.svg#gucci"></use>
+            </svg>
+            <svg class="marquee__icon" width="194" height="32">
+              <use href="./icons/marquee-sprite.svg#prada"></use>
+            </svg>
+            <svg class="marquee__icon" width="207" height="34">
+              <use href="./icons/marquee-sprite.svg#calvin-klein"></use>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="marquee-mobile-wrapper">
+        <!-- Верхний этаж: движение справа налево -->
+        <div class="marquee-mobile">
+          <div class="marquee-mobile__track">
+            <div class="marquee-mobile__group">
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="117"
+                height="24"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#versace"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="64"
+                height="27"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#zara"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="110"
+                height="26"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#gucci"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="127"
+                height="21"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#prada"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="135"
+                height="22"
+              >
+                <use
+                  href="./icons/marquee-mobile-sprite.svg#calvin-klein"
+                ></use>
+              </svg>
+            </div>
+
+            <!-- Копия группы для бесшовной прокрутки -->
+            <div class="marquee-mobile__group" aria-hidden="true">
+              <svg class="marquee-mobile__icon" width="117" height="24">
+                <use href="./icons/marquee-mobile-sprite.svg#versace"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="64" height="27">
+                <use href="./icons/marquee-mobile-sprite.svg#zara"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="110" height="26">
+                <use href="./icons/marquee-mobile-sprite.svg#gucci"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="127" height="21">
+                <use href="./icons/marquee-mobile-sprite.svg#prada"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="135" height="22">
+                <use
+                  href="./icons/marquee-mobile-sprite.svg#calvin-klein"
+                ></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Нижний этаж: движение слева направо -->
+        <div class="marquee-mobile marquee-mobile--reverse">
+          <div class="marquee-mobile__track">
+            <div class="marquee-mobile__group">
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="127"
+                height="21"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#prada"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="135"
+                height="22"
+              >
+                <use
+                  href="./icons/marquee-mobile-sprite.svg#calvin-klein"
+                ></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="117"
+                height="24"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#versace"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="64"
+                height="27"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#zara"></use>
+              </svg>
+              <svg
+                class="marquee-mobile__icon"
+                aria-hidden="true"
+                width="110"
+                height="26"
+              >
+                <use href="./icons/marquee-mobile-sprite.svg#gucci"></use>
+              </svg>
+            </div>
+
+            <!-- Копия группы для бесшовной прокрутки -->
+            <div class="marquee-mobile__group" aria-hidden="true">
+              <svg class="marquee-mobile__icon" width="127" height="21">
+                <use href="./icons/marquee-mobile-sprite.svg#prada"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="135" height="22">
+                <use
+                  href="./icons/marquee-mobile-sprite.svg#calvin-klein"
+                ></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="117" height="24">
+                <use href="./icons/marquee-mobile-sprite.svg#versace"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="64" height="27">
+                <use href="./icons/marquee-mobile-sprite.svg#zara"></use>
+              </svg>
+              <svg class="marquee-mobile__icon" width="110" height="26">
+                <use href="./icons/marquee-mobile-sprite.svg#gucci"></use>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="novelty">
+        <div class="container novelty__container cards__container">
+          <h2 class="novelty__title cards__title title-md">
+            НОВЫЕ ПОСТУПЛЕНИЯ
+          </h2>
+          <div class="novelty__card-section cards__section">
+            <article class="novelty__card card">
+              <img
+                class="novelty__card-img card__img"
+                src="./images/card-image-1.png"
+                alt="Черная футболка"
+              />
+              <h4 class="novelty__card-name card__name">Футболка с лентой</h4>
+              <svg class="novelty__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-4-5.svg"></use>
+              </svg>
+              <p class="novelty__card-price card__price">₽5000</p>
+              <p class="novelty__card-old-price card__old-price"></p>
+              <svg class="novelty__card-discount card__discount">
+                <use href=""></use>
+              </svg>
+            </article>
+            <article class="novelty__card card">
+              <img
+                class="novelty__card-img card__img"
+                src="./images/card-image-2.png"
+                alt="Синие джинсы"
+              />
+              <h4 class="novelty__card-name card__name">Узкие джинсы</h4>
+              <svg class="novelty__card-grade-icon card__grade-icon-3-5">
+                <use href="./icons/card-grade-icon-3-5.svg"></use>
+              </svg>
+              <div class="novelty__card-price-wrapper card__price-wrapper">
+                <p class="novelty__card-price card__price">₽5000</p>
+                <p class="novelty__card-old-price card__old-price">₽6000</p>
+                <svg class="novelty__card-discount card__discount">
+                  <use href="./icons/discount-20.svg"></use>
+                </svg>
+              </div>
+            </article>
+            <article class="novelty__card card">
+              <img
+                class="novelty__card-img card__img"
+                src="./images/card-image-3.png"
+                alt="Сине-красно-белая рубашка в клетку"
+              />
+              <h4 class="novelty__card-name card__name">Клетчатая рубашка</h4>
+              <svg class="novelty__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-4-5.svg"></use>
+              </svg>
+              <div class="novelty__card-price-wrapper card__price-wrapper">
+                <p class="novelty__card-price card__price">₽7000</p>
+                <p class="novelty__card-old-price card__old-price"></p>
+                <svg class="novelty__card-discount card__discount">
+                  <use href=""></use>
+                </svg>
+              </div>
+            </article>
+            <article class="novelty__card card">
+              <img
+                class="novelty__card-img card__img"
+                src="./images/card-image-4.png"
+                alt="Черная-оранжевая футболка с полосками"
+              />
+              <h4 class="novelty__card-name card__name">Футболка с полосами</h4>
+              <svg class="novelty__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-4-5.svg"></use>
+              </svg>
+              <div class="novelty__card-price-wrapper card__price-wrapper">
+                <p class="novelty__card-price card__price">₽6000</p>
+                <p class="novelty__card-old-price card__old-price">₽8000</p>
+                <svg class="novelty__card-discount card__discount">
+                  <use href="./icons/discount-30.svg"></use>
+                </svg>
+              </div>
+            </article>
+          </div>
+          <button class="novelty__button cards__button">Посмотреть всё</button>
+        </div>
+      </section>
+      <section class="leaderly">
+        <div class="container leaderly__container cards__container">
+          <h2 class="leaderly__title cards__title title-md">ЛИДЕРЫ ПРОДАЖ</h2>
+          <div class="leaderly__card-section cards__section">
+            <article class="leaderly__card card">
+              <img
+                class="leaderly__card-img card__img"
+                src="./images/card-image-5.png"
+                alt="Зелёная рубашка в полоску"
+              />
+              <h4 class="leaderly__card-name card__name">Рубашка в полоску</h4>
+              <svg class="leaderly__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-5.svg"></use>
+              </svg>
+              <p class="leaderly__card-price card__price">₽5000</p>
+              <p class="leaderly__card-old-price card__old-price">₽6000</p>
+              <svg class="leaderly__card-discount card__discount">
+                <use href="./icons/discount-20.svg"></use>
+              </svg>
+            </article>
+            <article class="leaderly__card card">
+              <img
+                class="leaderly__card-img card__img"
+                src="./images/card-image-6.png"
+                alt="Оранжевая футболка с надписью «Courage»"
+              />
+              <h4 class="leaderly__card-name card__name">Футболка «Courage»</h4>
+              <svg class="leaderly__card-grade-icon card__grade-icon-3-5">
+                <use href="./icons/card-grade-icon-4.svg"></use>
+              </svg>
+              <div class="leaderly__card-price-wrapper card__price-wrapper">
+                <p class="leaderly__card-price card__price">₽5000</p>
+                <p class="leaderly__card-old-price card__old-price">₽6000</p>
+                <svg class="leaderly__card-discount card__discount">
+                  <use href=""></use>
+                </svg>
+              </div>
+            </article>
+            <article class="leaderly__card card">
+              <img
+                class="leaderly__card-img card__img"
+                src="./images/card-image-7.png"
+                alt="Синие бриджи"
+              />
+              <h4 class="leaderly__card-name card__name">Свободные бермуды</h4>
+              <svg class="leaderly__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-3.svg"></use>
+              </svg>
+              <div class="leaderly__card-price-wrapper card__price-wrapper">
+                <p class="leaderly__card-price card__price">₽7000</p>
+                <p class="leaderly__card-old-price card__old-price"></p>
+                <svg class="leaderly__card-discount card__discount">
+                  <use href=""></use>
+                </svg>
+              </div>
+            </article>
+            <article class="leaderly__card card">
+              <img
+                class="leaderly__card-img card__img"
+                src="./images/card-image-8.png"
+                alt="Черные джинсы с потертостями"
+              />
+              <h4 class="leaderly__card-name card__name">
+                Потертые узкие джинсы
+              </h4>
+              <svg class="leaderly__card-grade-icon card__grade-icon-4-5">
+                <use href="./icons/card-grade-icon-4-5.svg"></use>
+              </svg>
+              <div class="leaderly__card-price-wrapper card__price-wrapper">
+                <p class="leaderly__card-price card__price">₽6000</p>
+                <p class="leaderly__card-old-price card__old-price">₽8000</p>
+                <svg class="leaderly__card-discount card__discount">
+                  <use href=""></use>
+                </svg>
+              </div>
+            </article>
+          </div>
+          <button class="leaderly__button cards__button">Посмотреть всё</button>
+        </div>
+      </section>
+      <section class="styles">
+        <div class="container styles__container">
+          <h2 class="styles__title title-md">ВЫБЕРИ СВОЙ СТИЛЬ</h2>
+          <div class="styles__card-wrapper">
+            <article class="styles__card card__style-1">
+              <h3 class="styles__card-title title-sm">Свободный</h3>
+            </article>
+            <article class="styles__card card__style-2">
+              <h3 class="styles__card-title title-sm">Формальный</h3>
+            </article>
+            <article class="styles__card card__style-3">
+              <h3 class="styles__card-title title-sm">Вечерний</h3>
+            </article>
+            <article class="styles__card card__style-4">
+              <h3 class="styles__card-title title-sm">Спорт</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
