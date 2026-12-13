@@ -53,7 +53,7 @@ button:focus-visible {
 
 .title-sm {
   font-weight: 700;
-  font-size: 36px;
+  font-size: clamp(1.875rem, 1.446rem + 0.89vw, 2.25rem);
   text-wrap: balance;
 }
 
