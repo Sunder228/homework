@@ -45,6 +45,12 @@ button:focus-visible {
   font-size: 48px;
 }
 
+@media (width <= 768px) {
+  .title-md {
+    font-size: 30px;
+  }
+}
+
 .title-sm {
   font-weight: 700;
   font-size: 36px;
@@ -54,11 +60,5 @@ button:focus-visible {
 @media (width <= 768px) {
   .title-sm {
     font-size: 24px;
-  }
-}
-
-@media (width <= 768px) {
-  .title-md {
-    font-size: 30px;
   }
 }
