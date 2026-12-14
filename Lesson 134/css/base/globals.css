@@ -39,6 +39,12 @@ button:focus-visible {
   color: rgba(0, 0, 0, 0.6);
 }
 
+@media (width <= 768px) {
+  .text-regular {
+    font-size: 14px;
+  }
+}
+
 .title-md {
   font-family: var(--second-family);
   font-weight: 900;
