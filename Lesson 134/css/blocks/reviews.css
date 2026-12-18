@@ -63,7 +63,7 @@
 
 @media (768px <= width <= 1024px) {
   .reviews__slide {
-    width: 350px;
+    width: clamp(22.5rem, -1.875rem + 50.78vw, 30.625rem);
   }
 }
 
