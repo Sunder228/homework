@@ -1,0 +1,9 @@
+.leaderly__container {
+  padding: 64px 0 80px 0;
+}
+
+@media (width <= 768px) {
+  .leaderly__container {
+    padding: 42px 0 50px 0;
+  }
+}

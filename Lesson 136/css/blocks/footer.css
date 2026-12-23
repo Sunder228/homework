@@ -1,0 +1,123 @@
+.footer__header {
+  background: linear-gradient(
+    to bottom,
+    var(--bg-color) 50%,
+    var(--secondary-color) 50%
+  );
+}
+
+.footer__spam {
+  display: flex;
+  align-items: center;
+  padding: 36px 64px;
+  border-radius: 20px;
+  background-color: var(--main-color);
+  justify-content: space-between;
+  gap: 20px;
+}
+
+@media (width <= 576px) {
+  .footer__spam {
+    padding: 32px 24px 28px 24px;
+  }
+}
+
+@media (width <= 800px) {
+  .footer__spam {
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 24px 28px 24px;
+    gap: 32px;
+  }
+}
+
+.footer__spam-text {
+  font-family: var(--second-family);
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 113%;
+  color: var(--bg-color);
+}
+
+@media (width <= 576px) {
+  .footer__spam-text {
+    font-size: 29px;
+    line-height: 117%;
+  }
+}
+
+.footer__spam-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+@media (width <= 576px) {
+  .footer__spam-controls {
+    gap: 12px;
+  }
+}
+
+.footer__spam-input {
+  width: fit-content;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border-radius: 62px;
+  padding: 12px 16px 14px 16px;
+  width: 349px;
+  height: 48px;
+  background-color: var(--bg-color);
+}
+
+@media (width <= 576px) {
+  .footer__spam-input {
+    width: 311px;
+    height: 42px;
+    padding: 11.5px 16px 11.5px 16px;
+  }
+}
+
+.footer__spam-input-text {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+@media (width <= 576px) {
+  .footer__spam-input-text {
+    font-size: 14px;
+  }
+}
+
+.footer__spam-input-icon {
+  width: 24px;
+  height: 24px;
+}
+
+@media (width <= 576px) {
+  .footer__spam-input-icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.footer__spam-button {
+  width: fit-content;
+  border-radius: 62px;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 14.8px 78.4px;
+  background-color: var(--bg-color);
+}
+
+@media (width <= 576px) {
+  .footer__spam-button {
+    padding: 13px 71.4px;
+    font-size: 14px;
+  }
+}

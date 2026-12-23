@@ -1,0 +1,128 @@
+.hero {
+    background-color: var(--banner-color);
+}
+
+.hero__container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-top: 96px;
+    padding-bottom: clamp(1.875rem, -4.268rem + 12.8vw, 7.25rem);
+}
+
+.hero__text-panel {
+    max-width: clamp(22.375rem, 16.015rem + 27.14vw, 40.438rem);
+    padding-top: clamp(2.5rem, -2.214rem + 9.82vw, 6.625rem);
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+}
+
+@media (width <= 768px) {
+    .hero__container {
+       align-items: center;
+       flex-wrap: wrap;
+       padding-bottom: 0;
+    }
+}
+
+.hero__title {
+    margin-bottom: clamp(1.25rem, 0.25rem + 2.08vw, 2.125rem);
+    font-family: var(--second-family);
+    font-weight: 900;
+    font-size: clamp(2rem, 1.45rem + 2.35vw, 3.563rem);
+    line-height: 112%;
+}
+
+.hero__text {
+    font-size: clamp(0.875rem, 0.831rem + 0.19vw, 1rem);
+    line-height: 137%;
+    margin-bottom: clamp(1.438rem, 0.795rem + 1.34vw, 2rem);
+    max-width: clamp(22.375rem, 18.128rem + 18.12vw, 34.438rem);
+}
+
+@media (width <= 768px) {
+    .hero__title {
+      line-height: 106%;
+    }
+
+    .hero__text {
+      line-height: 157%;
+    }
+}
+
+.hero__button {
+    margin-bottom: clamp(1.25rem, -0.75rem + 4.17vw, 3rem);
+    border-radius: 62px;
+    padding: 15px clamp(47px, 147.06px - 6.95vw, 121px);
+    width: fit-content;
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--bg-color);
+    background-color: var(--main-color);
+}
+
+.hero__number-panel {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 64px;
+}
+
+@media (width <= 768px) {
+    .hero__number-panel {
+      gap: 12px 56px;
+    }
+
+}
+
+.hero__card-number {
+    font-weight: 700;
+    font-size: clamp(1.5rem, 1.148rem + 1.5vw, 2.5rem);
+}
+
+.hero__card-text {
+    font-size: clamp(0.75rem, 0.662rem + 0.38vw, 1rem);
+    line-height: 138%
+}
+
+@media (width <= 768px) {
+    .hero__card-text {
+      line-height: 183%;
+    }
+}
+
+.hero__picture {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    object-fit: cover; 
+    z-index: 0;    
+}
+
+.hero__img {
+  display: block; /* убирает лишний отступ снизу в 3-4px */
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero__picture {
+    width: clamp(25rem, -0.392rem + 52.9vw, 39.25rem);
+    height: auto; 
+  }
+}
+
+@media (width <= 768px) {
+    .hero__picture {
+       position: static;
+       z-index: 1;
+    }
+}
+
+@media (width > 1440px) {
+    .hero__picture {
+        right: max(0, calc(50vw - 720px));
+    }
+}
