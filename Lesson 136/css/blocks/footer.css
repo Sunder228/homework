@@ -121,3 +121,8 @@
     font-size: 14px;
   }
 }
+
+.footer__footer-container {
+  display: flex;
+  flex-direction: column;
+}
