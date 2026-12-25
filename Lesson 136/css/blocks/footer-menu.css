@@ -1,9 +1,30 @@
-.footer__menu {
+.footer-menu {
   padding-block: 50px;
   display: flex;
-  flex-direction: row;
-  gap: clamp(4.75rem, 1.768rem + 6.21vw, 7.359rem);
-  border: 1px solid rgba(0, 0, 0, 0.1);
+  justify-content: space-between;
+  gap: 24px clamp(3.75rem, -14.297rem + 24.06vw, 7.359rem);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+@media (width <= 768px) {
+  .footer-menu {
+    justify-content: flex-start;
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+}
+
+@media (width <= 768px) {
+  .footer-menu__logo {
+    font-size: 28px;
+  }
+}
+
+@media (width <= 768px) {
+  .footer-menu__text {
+    line-height: 143%;
+  }
 }
 
 .footer-menu__card {
@@ -13,21 +34,28 @@
   gap: 25px;
 }
 
-.footer-menu__sm-logo {
+@media (width <= 768px) {
+  .footer-menu__card {
+    max-width: 100%;
+    gap: 14px;
+  }
+}
+
+.footer-menu__sn-logo {
   margin-top: 10px;
   display: flex;
   gap: 12px;
 }
 
-.footer-menu__sm-logo-icon {
-  width: 28px;
-  height: 28px;
+@media (width <= 768px) {
+  .footer-menu__sn-logo {
+    margin-top: 6px;
+  }
 }
 
-.footer-menu__list {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
+.footer-menu__sn-logo-icon {
+  width: 28px;
+  height: 28px;
 }
 
 .footer-menu__list-name {
@@ -39,4 +67,18 @@
   line-height: 113%;
   letter-spacing: 0.19em;
   text-transform: uppercase;
+}
+
+@media (width <= 768px) {
+  .footer-menu__list-name {
+    font-size: 14px;
+    line-height: 129%;
+    letter-spacing: 0.21em;
+  }
+}
+
+.footer-menu__list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
 }
